@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Interview: Useful Language & Role-Play Guide</title>
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Подключение шрифта Inter с поддержкой кириллицы -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Плавное скрытие и показ переводов */
+        .ru-translation {
+            transition: opacity 0.2s ease, max-height 0.25s ease;
+        }
+        body.hide-ru .ru-translation {
+            display: none;
+        }
+        /* Стили для печати */
+        @media print {
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background-color: white !important;
+                color: black !important;
+            }
+            .card-item {
+                break-inside: avoid;
+                border: 1px solid #cbd5e1 !important;
+                box-shadow: none !important;
+                margin-bottom: 1rem !important;
+            }
+            body.hide-ru .ru-translation {
+                display: inline !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900 pb-16">
+
+    <!-- Верхняя шапка -->
+    <header class="bg-gradient-to-br from-indigo-700 via-indigo-600 to-blue-700 text-white shadow-md">
+        <div class="max-w-4xl mx-auto px-4 py-6 sm:py-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-white/15 text-indigo-50 backdrop-blur-sm">
+                    10th Grade English • Speaking & Role-Play
+                </span>
+                <button onclick="window.print()" class="no-print inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-white/10 hover:bg-white/20 text-white transition cursor-pointer">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+                    </svg>
+                    Распечатать
+                </button>
+            </div>
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight">
+                Job Interview: Useful Language & Role-Play Guide
+            </h1>
+            <p class="mt-2 text-indigo-100 text-sm sm:text-base max-w-2xl">
+                Памятка с полезными английскими фразами и чек-лист для составления диалога-собеседования в парах.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 mt-6 space-y-6">
+
+        <!-- Блок правил игры -->
+        <section class="bg-amber-50 border border-amber-200 rounded-2xl p-4 sm:p-5 shadow-sm">
+            <div class="flex items-start gap-3">
+                <div class="flex-shrink-0 w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-lg">
+                    🎭
+                </div>
+                <div class="flex-1">
+                    <h2 class="text-base sm:text-lg font-bold text-amber-950">
+                        Game Rules / Правила ролевой игры
+                    </h2>
+                    <ul class="mt-2 space-y-1.5 text-sm text-amber-900 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <span class="font-bold text-amber-600 mt-0.5">•</span>
+                            <span><strong>Никаких спойлеров:</strong> нельзя называть имена персонажей и названия мультфильмов, фильмов или книг!</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="font-bold text-amber-600 mt-0.5">•</span>
+                            <span><strong>Раскрывайте образ через детали:</strong> характер, привычки, особые навыки, график и условия работы, чтобы одноклассники смогли вас угадать.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="font-bold text-amber-600 mt-0.5">•</span>
+                            <span><strong>Обязательный минимум:</strong> в диалоге должны прозвучать <strong>все 8 пунктов</strong> ниже (минимум 1–2 реплики на каждый пункт).</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Липкая панель управления (фильтры, перевод, прогресс) -->
+        <div class="no-print sticky top-2 z-30 bg-white/95 backdrop-blur-md border border-slate-200 rounded-2xl p-3 shadow-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                
+                <!-- Фильтры разделов -->
+                <div class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Фильтр разделов">
+                    <button onclick="setFilter('all')" id="btn-all" class="filter-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition cursor-pointer">
+                        Все (1–8)
+                    </button>
+                    <button onclick="setFilter('employer')" id="btn-employer" class="filter-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                        Работодатель (1–5)
+                    </button>
+                    <button onclick="setFilter('applicant')" id="btn-applicant" class="filter-btn px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition cursor-pointer">
+                        Кандидат (6–8)
+                    </button>
+                </div>
+
+                <!-- Правая часть: переключатель перевода и счетчик прогресса -->
+                <div class="flex items-center justify-between sm:justify-end gap-3 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                    <!-- Переключатель перевода -->
+                    <button onclick="toggleTranslation()" id="toggle-ru-btn" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 transition cursor-pointer">
+                        <span id="ru-eye-icon">👁️</span>
+                        <span id="ru-btn-text">Скрыть перевод</span>
+                    </button>
+
+                    <!-- Счетчик готовности пунктов -->
+                    <div class="flex items-center gap-2 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-xl">
+                        <span class="text-xs font-semibold text-emerald-800 whitespace-nowrap" id="progress-text">0 / 8 готово</span>
+                        <button onclick="resetChecklist()" title="Сбросить отметки" class="text-emerald-600 hover:text-emerald-800 text-xs underline cursor-pointer ml-1">
+                            Сброс
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Легенда ролей -->
+        <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm px-1">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-3 h-3 rounded-full bg-indigo-600"></span>
+                <span class="font-semibold text-slate-700">Employer</span>
+                <span class="text-slate-500 ru-translation">— Работодатель</span>
+            </div>
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-3 h-3 rounded-full bg-emerald-600"></span>
+                <span class="font-semibold text-slate-700">Applicant</span>
+                <span class="text-slate-500 ru-translation">— Кандидат (соискатель)</span>
+            </div>
+            <div class="text-slate-400 text-xs ml-auto hidden sm:block">
+                Нажимайте на галочку справа у пункта, чтобы отметить готовые реплики
+            </div>
+        </div>
+
+        <!-- ЧАСТЬ 1: ВОПРОСЫ РАБОТОДАТЕЛЯ -->
+        <section id="section-employer" class="space-y-4">
+            <div class="flex items-center gap-3 pt-2">
+                <div class="h-8 w-1.5 rounded-full bg-indigo-600"></div>
+                <div>
+                    <h2 class="text-lg sm:text-xl font-bold text-slate-900">
+                        Part 1: Employer's Questions & Applicant's Answers
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-500 ru-translation">
+                        Вопросы работодателя и ответы кандидата (пункты 1–5)
+                    </p>
+                </div>
+            </div>
+
+            <!-- Карточка 1 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="1">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">1</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Motivation</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Причина и мотивация устройства на работу</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <!-- Вопрос работодателя -->
+                    <div class="bg-indigo-50/70 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-1.5">
+                            Employer (Вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “Why do you want to work here? / What attracted you to this position?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Почему вы хотите здесь работать? / Что привлекло вас в этой должности?
+                        </p>
+                    </div>
+                    <!-- Ответы кандидата -->
+                    <div class="bg-emerald-50/50 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-2">
+                            Applicant (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “I’ve always been passionate about...”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я всегда увлекался / горел желанием заниматься...</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “This job is a perfect opportunity for me to use my skills in...”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Эта работа — отличная возможность применить мои навыки в...</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I admire your company / place because...”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я восхищаюсь вашей компанией / местом, потому что...</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 2 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="2">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">2</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Strengths & Personal Qualities</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Сильные стороны и личные качества</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-indigo-50/70 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-1.5">
+                            Employer (Вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “What are your greatest strengths? / How would you describe yourself?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Каковы ваши главные сильные стороны? / Как бы вы описали себя?
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/50 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-2">
+                            Applicant (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “I consider myself to be reliable, hardworking, and creative.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я считаю себя надежным, трудолюбивым и креативным.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “My strongest quality is that I’m very loyal / patient / energetic.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Мое главное качество в том, что я очень преданный / терпеливый / энергичный.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I’m a fast learner and a great team player.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я быстро учусь и отлично работаю в команде.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="3">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">3</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Experience & Special Skills</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Прошлый опыт и особые навыки</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-indigo-50/70 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-1.5">
+                            Employer (Вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “Do you have any relevant experience or special skills?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Есть ли у вас подходящий опыт или особые навыки?
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/50 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-2">
+                            Applicant (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “In my previous role, I was responsible for...”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">На прошлой должности я отвечал за...</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I’m really good at solving problems / cooking / fighting / repairing things.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я отлично умею решать проблемы / готовить / сражаться / чинить вещи.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I don’t have much formal experience, but I’m eager to learn.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">У меня не так много официального опыта, но я горю желанием учиться.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 4 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="4">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">4</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Weaknesses</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Слабые стороны и недостатки</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-indigo-50/70 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-1.5">
+                            Employer (Вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “What would you say is your biggest weakness?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Что бы вы назвали своей самой главной слабой стороной?
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/50 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-2">
+                            Applicant (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “Sometimes I can be a bit too talkative / emotional / impatient.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Иногда я бываю слишком болтливым / эмоциональным / нетерпеливым.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I tend to get distracted easily, but I’m working on it.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я склонен легко отвлекаться, но я работаю над этим.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “My main weakness is that I’m afraid of... / I hate...”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Моя главная слабость в том, что я боюсь... / ненавижу...</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 5 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="5">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">5</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Stress & Problem-solving</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Поведение в стрессовых и опасных ситуациях</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-indigo-50/70 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-1.5">
+                            Employer (Вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “How do you handle stress or dangerous situations?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Как вы справляетесь со стрессом или опасными ситуациями?
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/50 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-2">
+                            Applicant (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “I usually stay calm and think logically under pressure.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Обычно я сохраняю спокойствие и мыслю логически в напряженных ситуациях.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “To be honest, I panic at first, but I never give up.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Честно говоря, сначала я паникую, но никогда не сдаюсь.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “I always try to find a creative way out of trouble.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Я всегда стараюсь найти нестандартный выход из беды.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- ЧАСТЬ 2: ВСТРЕЧНЫЕ ВОПРОСЫ КАНДИДАТА -->
+        <section id="section-applicant" class="space-y-4 pt-4">
+            <div class="flex items-center gap-3">
+                <div class="h-8 w-1.5 rounded-full bg-emerald-600"></div>
+                <div>
+                    <h2 class="text-lg sm:text-xl font-bold text-slate-900">
+                        Part 2: Applicant's Questions & Employer's Answers
+                    </h2>
+                    <p class="text-xs sm:text-sm text-slate-500 ru-translation">
+                        Встречные вопросы кандидата и ответы работодателя (пункты 6–8)
+                    </p>
+                </div>
+            </div>
+
+            <!-- Карточка 6 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="6">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center">6</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Working Hours & Schedule</h3>
+                            <p class="text-xs text-slate-500 ru-translation">График работы, ночные смены и переработки</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <!-- Вопрос кандидата -->
+                    <div class="bg-emerald-50/70 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-1.5">
+                            Applicant (Встречный вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “What are the working hours? / Will I have to work night shifts or weekends?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Какой график работы? / Придется ли мне работать в ночные смены или по выходным?
+                        </p>
+                    </div>
+                    <!-- Ответы работодателя -->
+                    <div class="bg-indigo-50/50 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-2">
+                            Employer (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “It’s a full-time / part-time job with flexible hours.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Это работа на полную / частичную занятость с гибким графиком.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “You’ll have to work night shifts / overtime quite often.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Вам придется довольно часто работать в ночные смены / сверхурочно.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “The schedule is irregular — you need to be ready 24/7.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">График ненормированный — нужно быть на связи 24/7.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 7 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="7">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center">7</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Working Conditions & Duties</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Условия труда, рабочее место и обязанности</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-emerald-50/70 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-1.5">
+                            Applicant (Встречный вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “What will my main duties be? / What are the working conditions like?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Какими будут мои главные обязанности? / Каковы условия труда?
+                        </p>
+                    </div>
+                    <div class="bg-indigo-50/50 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-2">
+                            Employer (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “Your main responsibility will be to protect / cook / clean / assist me.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Вашей главной обязанностью будет защищать / готовить / убирать / помогать мне.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “The working environment can be quite dangerous / noisy / cold / secret.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Рабочая обстановка может быть довольно опасной / шумной / холодной / секретной.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “You’ll be working underground / outdoors / in a castle / in a lab.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Вы будете работать под землей / на свежем воздухе / в замке / в лаборатории.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Карточка 8 -->
+            <article class="card-item bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition-all" data-point="8">
+                <div class="bg-slate-50/80 border-b border-slate-100 px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <span class="flex-shrink-0 w-7 h-7 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center">8</span>
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base sm:text-lg">Salary & Benefits</h3>
+                            <p class="text-xs text-slate-500 ru-translation">Зарплата, премии и бонусы</p>
+                        </div>
+                    </div>
+                    <label class="no-print inline-flex items-center gap-2 cursor-pointer select-none px-2.5 py-1.5 rounded-xl hover:bg-slate-200/60 transition">
+                        <input type="checkbox" class="point-checkbox w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer" onchange="updateProgress()">
+                        <span class="text-xs font-medium text-slate-600 hidden sm:inline">Готово</span>
+                    </label>
+                </div>
+                <div class="p-4 sm:p-6 space-y-4">
+                    <div class="bg-emerald-50/70 border-l-4 border-emerald-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-1.5">
+                            Applicant (Встречный вопрос)
+                        </span>
+                        <p class="font-semibold text-slate-900 text-sm sm:text-base">
+                            “What is the starting salary? / Are there any bonuses or perks?”
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1 ru-translation">
+                            Какая стартовая зарплата? / Есть ли какие-нибудь бонусы или льготы?
+                        </p>
+                    </div>
+                    <div class="bg-indigo-50/50 border-l-4 border-indigo-600 rounded-r-xl p-3.5">
+                        <span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold uppercase tracking-wider bg-indigo-100 text-indigo-800 mb-2">
+                            Employer (Варианты ответа)
+                        </span>
+                        <ul class="space-y-2.5 text-sm sm:text-base">
+                            <li>
+                                <div class="font-medium text-slate-900">• “We offer a competitive salary plus free meals / accommodation.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Мы предлагаем достойную зарплату плюс бесплатное питание / проживание.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “Honestly, the pay is very low, or even zero, at the beginning.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Честно говоря, оплата поначалу очень низкая или вообще нулевая.</div>
+                            </li>
+                            <li>
+                                <div class="font-medium text-slate-900">• “Instead of money, you’ll get bananas / magic lessons / great experience.”</div>
+                                <div class="text-xs sm:text-sm text-slate-500 pl-3 ru-translation">Вместо денег вы будете получать бананы / уроки магии / отличный опыт.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Финальная плашка поздравления при 8/8 -->
+        <div id="completion-banner" class="hidden no-print bg-emerald-600 text-white rounded-2xl p-4 sm:p-5 shadow-md flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <span class="text-2xl">🎉</span>
+                <div>
+                    <h4 class="font-bold text-base sm:text-lg">Все 8 пунктов готовы!</h4>
+                    <p class="text-xs sm:text-sm text-emerald-100">Проверьте, что вы не назвали имена персонажей, и потренируйтесь с выражением перед выступлением!</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // Переключение фильтров разделов
+        function setFilter(filter) {
+            const employerSec = document.getElementById('section-employer');
+            const applicantSec = document.getElementById('section-applicant');
+            
+            // Обновляем видимость секций
+            if (filter === 'all') {
+                employerSec.classList.remove('hidden');
+                applicantSec.classList.remove('hidden');
+            } else if (filter === 'employer') {
+                employerSec.classList.remove('hidden');
+                applicantSec.classList.add('hidden');
+            } else if (filter === 'applicant') {
+                employerSec.classList.add('hidden');
+                applicantSec.classList.remove('hidden');
+            }
+
+            // Обновляем стили кнопок
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+            });
+
+            const activeBtn = document.getElementById('btn-' + filter);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+                activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+            }
+        }
+
+        // Переключение видимости русского перевода
+        let isRuHidden = false;
+        function toggleTranslation() {
+            isRuHidden = !isRuHidden;
+            document.body.classList.toggle('hide-ru', isRuHidden);
+            
+            const btnText = document.getElementById('ru-btn-text');
+            const eyeIcon = document.getElementById('ru-eye-icon');
+            
+            if (isRuHidden) {
+                btnText.textContent = 'Показать перевод';
+                eyeIcon.textContent = '🙈';
+            } else {
+                btnText.textContent = 'Скрыть перевод';
+                eyeIcon.textContent = '👁️';
+            }
+        }
+
+        // Обновление прогресса чек-листа и подсветка готовых карточек
+        function updateProgress() {
+            const checkboxes = document.querySelectorAll('.point-checkbox');
+            let checkedCount = 0;
+
+            checkboxes.forEach(cb => {
+                const card = cb.closest('.card-item');
+                if (cb.checked) {
+                    checkedCount++;
+                    card.classList.add('ring-2', 'ring-emerald-400', 'border-emerald-300');
+                    card.classList.remove('border-slate-200');
+                } else {
+                    card.classList.remove('ring-2', 'ring-emerald-400', 'border-emerald-300');
+                    card.classList.add('border-slate-200');
+                }
+            });
+
+            const progressText = document.getElementById('progress-text');
+            progressText.textContent = `${checkedCount} / 8 готово`;
+
+            const banner = document.getElementById('completion-banner');
+            if (checkedCount === 8) {
+                banner.classList.remove('hidden');
+            } else {
+                banner.classList.add('hidden');
+            }
+        }
+
+        // Сброс всех галочек
+        function resetChecklist() {
+            const checkboxes = document.querySelectorAll('.point-checkbox');
+            checkboxes.forEach(cb => {
+                cb.checked = false;
+            });
+            updateProgress();
+        }
+    </script>
+</body>
+</html>
